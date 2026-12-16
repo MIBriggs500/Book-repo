@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#292727">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#151413">
+    <title>Phoenix Rising</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Eagle+Lake&family=IM+Fell+English:ital@0;1&family=Pirata+One&family=Special+Elite&family=Caveat:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" type="image/png" href="img/phoenix.png">
+    <link rel="preload" href="sections/home.htm" as="fetch" crossorigin>
+    <link rel="preload" href="sections/read.htm" as="fetch" crossorigin>
+    <link rel="preload" href="sections/about.htm" as="fetch" crossorigin>
+</head>
+<body>
+<header>
+ <a id="logo" href="#home"><img class="lg" src="img/phoenix.png" alt="Phoenix Rising logo" width="40" height="40"><b>Phoenix Rising</b></a>
+ <nav><button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+ <ul id="links"><li><a href="#home">Home</a></li><li><a href="#read">Read</a></li><li><a href="#about">About</a></li></ul></nav>
+</header>
+<main>
+    <!-- Sections injected by js/js.js from sections/*.htm -->
+</main>
+<footer>© 2026 Phoenix Rising · written by Mars Briggs</footer>
+<canvas id="fire" aria-hidden="true"></canvas>
+<div class="scare" id="scare" role="alert"></div>
+<script src="js/js.js"></script>
+</body>
+</html>
