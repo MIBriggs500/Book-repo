@@ -2,14 +2,16 @@
 #### “Before there was time—before there was anything—there were monsters.”
 :font: normal
 
-It's said the lords of Hel waged endless wars for their shattered realm, each one clawing for dominion over the bones of what remained. Crowned in malice and armed with their greed, they turned on one another like rabid dogs, burning villages and poisoning the water. The cities vanished, their grandeur choked beneath rivers of choking ash. The land itself erupted and convulsed beneath their betrayal.
+They say the lords of Hel warred in the dark beneath the world, and never once stopped. Each crowned himself in malice and clawed for dominion over the bones of what remained. They turned on one another like rabid dogs. They burned what could burn, and what could not burn they desecrated. Cities vanished beneath rivers of ash, and the ground itself convulsed in its dying.
 
-Among those lords whose cruelty became legend, an evil who made suffering an artform. The legions he commanded were horrors made real, and at their head rode a general wreathed in darkness, a merciless harbinger of annihilation. Stories tell that where ever he passed, all were doomed to suffer. Cities in his path crumbled into skeletons of their former selves. His name alone was enough to silence the most wrathful of Hel's inhabitants, a whisper of absolute dread.
+Out of those lords rose a devil who made suffering an art. The legions he commanded were horrors the tongue has no name for. Where they marched, cities crumbled into skeletons. His name alone could silence the cruelest creature in Hel.
 
-Yet, a silent fracture formed in his unwavering stoicism, signaling a change no one saw coming. Nobody could have predicted the moment, nor fathom the cause. No one really knows what cracked through the armor of that dark general's wrath, only that in the final years of his lord's campaign, he began to grow soft. His blade still obeyed its grim purpose, but the will behind it had irrevocably turned.
+Then came the Cataclysm. The sky tore open like cloth. The earth split. Out of the fissures poured the legions of Hel, shrieking, and at their head rode the devil's general, dark and silent. The races of Aurum took one look at his visage and lost heart. Our villages fell, swarmed in a night. The great alliances shattered. Brother turned on brother as fear tore every bond. Kingdoms broke into hungry, warring scraps, each one grabbing what it could while the land was carved apart around them.
 
-Then came the day of reckoning: The Cataclysm. The sky of Arcalis tore open, and the earth split apart. From the fissure poured the legions of Hel, shrieking abominations bent on conquest. The dark general rode at the front, his presence demoralized the races of Aurum. Our villages began to fall, swarmed by abominations. The Alliances of Arcalis began to shatter before the tide. Brother turned on brother as primal fear tore bonds asunder. Kingdoms fractured into desperate, warring factions, each scrambling for resources as the land itself was carved apart by war.
+Something changed in the general. Some say mercy. Some say madness. Some say the devil's own treachery, a trap within a trap. None of them were there. All the tale knows is that in the last years of the campaign, the blade still obeyed, but the will behind it had turned.
 
- As the mortal world began to falter, as hope seemed irrevocably lost, the general turned. He made a decision and, without a word, he unleashed his wrath upon his own. He relentlessly hunted down every last abomination he had unleashed upon this land. He cut through the legions he once commanded like a storm of righteous fury. The battlefields erupted into a maelstrom of chaos. 
+When the mortal world was failing, when even hope had stopped pretending, the general made his choice. He said nothing. He turned on his own. He hunted down every horror he had loosed upon the land, cutting through the legions he had once commanded like a storm. The battlefields boiled with chaos.
 
-He rallied what remained of the desperate peoples he had invaded, forging a path to the breach where the last of the invaders held fast, their strength failing but their malice enduring. Together they slammed the gate to Hel shut. Sealing it against the ravenous Helfire...
+Then he went among the broken peoples he had invaded and gathered what was left, and he led them to the breach, where the last of the invaders still held, failing, but not yet finished with their malice.
+
+Together they slammed the gate of Hel shut against the ravenous Helfire.

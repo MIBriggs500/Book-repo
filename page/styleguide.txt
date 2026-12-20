@@ -4,3 +4,5 @@
 causes the next attached lines to be written red
 
 _italic_
+
+:font: gothic

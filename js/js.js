@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', async () => { await loadSections()
 // ════════════════════════════════
 const CHAPTERS = [ // add a line per chapter: {title, file}
   { title: 'Prologue', file: 'page/pro.md' },
-  { title: 'Chapter One: Ember and Ash', file: 'page/ch1.md' }
+  { title: 'Chapter One: Chance Encounter', file: 'page/ch1.md' }
 ];
 
 
@@ -62,7 +62,7 @@ function init() {
   $('#scare').onclick = () => $('#scare').classList.remove('on');
 
   // ───────── reader (paged, like your original) ─────────
-  const PARAS_PER_PAGE = 6, seen = new Set(); let idx = 0, pg = 0, pages = [];
+  const PARAS_PER_PAGE = 8, seen = new Set(); let idx = 0, pg = 0, pages = [];
   function paginate(html) {
     const w = document.createElement('div'); w.innerHTML = html; const out = []; let cur = [], n = 0;
     [...w.children].forEach(el => { if (n >= PARAS_PER_PAGE) { out.push(cur); cur = []; n = 0 } cur.push(el.outerHTML); if (!el.classList.contains('cue')) n++ });
